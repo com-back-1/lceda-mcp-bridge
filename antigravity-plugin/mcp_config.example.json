@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "lceda-mcp": {
+      "command": "<PATH_TO_LCEDA_MCP>\\.venv\\Scripts\\python.exe",
+      "args": [
+        "<PATH_TO_LCEDA_MCP>\\server.py"
+      ]
+    }
+  }
+}

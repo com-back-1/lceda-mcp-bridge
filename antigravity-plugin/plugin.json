@@ -1,0 +1,11 @@
+{
+  "name": "lceda",
+  "displayName": "嘉立创 EDA Pro",
+  "version": "1.1.0",
+  "description": "连接浏览器与嘉立创 EDA 专业版（EasyEDA Pro），支持自定义元器件设计、原理图绘制、一键完成 PCB 布局布线铺铜、视图截图核对与 Gerber/BOM/CPL 导出，兼容 Antigravity 与 DeepSeek 桌面端。",
+  "suggestedPrompts": [
+    "检查嘉立创 EDA 浏览器连接状态，如未打开请帮我打开网页版并指导导入桥接扩展",
+    "在嘉立创 EDA 中设计一个自定义元器件并完成原理图绘制与 ERC 检查",
+    "将当前原理图一步完成 PCB 布局布线、GND 铺铜、DRC 校验并导出 Gerber 打样文件"
+  ]
+}

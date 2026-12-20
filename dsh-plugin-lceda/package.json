@@ -1,0 +1,25 @@
+{
+  "name": "dsh-plugin-lceda",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness EasyEDA Pro (嘉立创 EDA 专业版) MCP & browser WebSocket bridge plugin bundle",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "lceda",
+    "easyeda",
+    "pcb",
+    "eda",
+    "mcp"
+  ],
+  "files": [
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT"
+}

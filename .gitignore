@@ -1,0 +1,29 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Keep compiled EasyEDA Pro extension bundle inside eext/
+!eext/dist/
+!eext/dist/index.js
+
+# Local runtime state, captures, exports, and logs
+runtime/
+
+# Local private EDA homework/project outputs
+projects/
+
+# Local machine-specific shortcut launcher (repo provides portable start-monitor.vbs)
+启动嘉立创EDA桥接监控.vbs
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

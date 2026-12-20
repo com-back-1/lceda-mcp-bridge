@@ -1,0 +1,17 @@
+[project]
+name = "lceda-mcp"
+version = "1.0.0"
+description = "Dual-client (Antigravity & DeepSeek Harness) MCP server and WebSocket bridge for EasyEDA Pro (嘉立创 EDA 专业版)"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.0.0",
+    "starlette>=0.37.0",
+    "uvicorn>=0.30.0",
+    "websockets>=12.0",
+    "pillow>=10.0.0",
+    "pyyaml>=6.0",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"

@@ -1,0 +1,14 @@
+# dsh-plugin-lceda —— DeepSeek Harness bundle patch
+# Replace <PATH_TO_LCEDA_MCP> with the absolute path to your cloned repository.
+# Tools are registered in DeepSeek Harness as mcp__lceda__*.
+
+- insert:
+    - id: mcp-lceda
+      name: "@deepseek-ai/dsh-mcp-client"
+      config:
+        serverName: lceda
+        transport: stdio
+        command: '<PATH_TO_LCEDA_MCP>\.venv\Scripts\python.exe'
+        args:
+          - '<PATH_TO_LCEDA_MCP>\server.py'
+        toolCallTimeoutMs: 180000

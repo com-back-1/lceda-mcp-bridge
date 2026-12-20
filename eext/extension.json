@@ -1,0 +1,101 @@
+{
+  "name": "lceda-ai-bridge",
+  "uuid": "8f3c2a91e4b74d60a912c5e8f7b31042",
+  "displayName": "AI 遥控桥接 (Antigravity & DeepSeek)",
+  "description": "连接本地 AI 桥接中心，让 Antigravity 与 DeepSeek 桌面端通过 WebSocket 遥控嘉立创 EDA 专业版完成元器件、原理图与 PCB 一体化设计。",
+  "version": "1.1.0",
+  "publisher": "local-ai-bridge",
+  "engines": {
+    "eda": ">=2.2.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "extension-store",
+    "url": ""
+  },
+  "categories": [
+    "Utility"
+  ],
+  "keywords": [
+    "ai",
+    "mcp",
+    "bridge",
+    "antigravity",
+    "deepseek",
+    "automation"
+  ],
+  "activationEvents": {},
+  "entry": "./dist/index",
+  "dependentExtensions": {},
+  "headerMenus": {
+    "home": [
+      {
+        "id": "lceda-ai-bridge-home-menu",
+        "title": "AI 遥控桥接",
+        "menuItems": [
+          {
+            "id": "lceda-ai-connect-home",
+            "title": "连接/重连 AI 桥接",
+            "registerFn": "connectBridge"
+          },
+          {
+            "id": "lceda-ai-disconnect-home",
+            "title": "断开 AI 桥接",
+            "registerFn": "disconnectBridge"
+          },
+          {
+            "id": "lceda-ai-status-home",
+            "title": "查看桥接状态",
+            "registerFn": "showStatus"
+          }
+        ]
+      }
+    ],
+    "sch": [
+      {
+        "id": "lceda-ai-bridge-sch-menu",
+        "title": "AI 遥控桥接",
+        "menuItems": [
+          {
+            "id": "lceda-ai-connect-sch",
+            "title": "连接/重连 AI 桥接",
+            "registerFn": "connectBridge"
+          },
+          {
+            "id": "lceda-ai-disconnect-sch",
+            "title": "断开 AI 桥接",
+            "registerFn": "disconnectBridge"
+          },
+          {
+            "id": "lceda-ai-status-sch",
+            "title": "查看桥接状态",
+            "registerFn": "showStatus"
+          }
+        ]
+      }
+    ],
+    "pcb": [
+      {
+        "id": "lceda-ai-bridge-pcb-menu",
+        "title": "AI 遥控桥接",
+        "menuItems": [
+          {
+            "id": "lceda-ai-connect-pcb",
+            "title": "连接/重连 AI 桥接",
+            "registerFn": "connectBridge"
+          },
+          {
+            "id": "lceda-ai-disconnect-pcb",
+            "title": "断开 AI 桥接",
+            "registerFn": "disconnectBridge"
+          },
+          {
+            "id": "lceda-ai-status-pcb",
+            "title": "查看桥接状态",
+            "registerFn": "showStatus"
+          }
+        ]
+      }
+    ]
+  }
+}
